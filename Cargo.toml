@@ -1,0 +1,24 @@
+[package]
+name = "nexcore-homeostasis-memory"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+authors.workspace = true
+license.workspace = true
+description = "Incident memory and response playbooks for the Homeostasis Machine"
+
+[dependencies]
+nexcore-homeostasis-primitives = { path = "../nexcore-homeostasis-primitives" }
+nexcore-lex-primitiva = { workspace = true }
+serde = { workspace = true, features = ["derive"] }
+serde_json = { workspace = true }
+nexcore-chrono = { workspace = true }
+nexcore-error = { workspace = true }
+tracing = { workspace = true }
+tokio = { workspace = true, features = ["sync", "time"] }
+
+[dev-dependencies]
+tokio = { workspace = true, features = ["full", "test-util"] }
+
+[lints]
+workspace = true
